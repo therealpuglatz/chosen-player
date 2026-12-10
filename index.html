@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chosen Player — The Coronation | נגן IPTV, EPG, VOD וסדרות ל-Windows</title>
+  <meta name="description" content="Chosen Player — The Coronation: נגן IPTV, לוח שידורים (EPG), ארכיון Catchup, הקלטות DVR, סרטים וסדרות עם פוסטרים מ-IMDb ותרגומים מובנים ל-Windows 64-bit." />
+
+  <!-- Google Fonts: Heebo (Hebrew) & Inter (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#090D16',
+              900: '#0E1420',
+              800: '#141D2C',
+              700: '#1C293D',
+              600: '#2D3E56',
+            },
+            gold: {
+              300: '#F5D88E',
+              400: '#E8BC5A',
+              500: '#D6AE58',
+              600: '#B58C35',
+            },
+            turq: {
+              300: '#6FF0D9',
+              400: '#48E0C6',
+              500: '#109894',
+              600: '#0B7774',
+            }
+          },
+          fontFamily: {
+            he: ['Heebo', 'Segoe UI', 'sans-serif'],
+            en: ['Inter', 'Segoe UI', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #0E1420;
+      color: #E6EDF7;
+      font-family: 'Heebo', 'Segoe UI', sans-serif;
+      overflow-x: hidden;
+    }
+    html[dir="ltr"] body {
+      font-family: 'Inter', 'Segoe UI', sans-serif;
+    }
+    /* Subtle royal ambient glow */
+    .hero-glow {
+      background:
+        radial-gradient(60% 50% at 50% 0%, rgba(232, 188, 90, 0.14) 0%, rgba(14, 20, 32, 0) 70%),
+        radial-gradient(45% 45% at 85% 20%, rgba(16, 152, 148, 0.14) 0%, rgba(14, 20, 32, 0) 70%);
+    }
+    .glass-card {
+      background: linear-gradient(180deg, rgba(28, 41, 61, 0.65) 0%, rgba(20, 29, 44, 0.85) 100%);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(45, 62, 86, 0.85);
+    }
+    .glass-card:hover {
+      border-color: rgba(232, 188, 90, 0.45);
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F5D88E 0%, #E8BC5A 50%, #D6AE58 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #E8BC5A 0%, #D6AE58 100%);
+      color: #0E1420;
+      box-shadow: 0 8px 28px -6px rgba(232, 188, 90, 0.42);
+    }
+    .btn-gold:hover {
+      background: linear-gradient(135deg, #F5D88E 0%, #E8BC5A 100%);
+      box-shadow: 0 10px 32px -4px rgba(232, 188, 90, 0.58);
+    }
+    .btn-turq {
+      background: linear-gradient(135deg, #109894 0%, #0B7774 100%);
+      color: #FFFFFF;
+      box-shadow: 0 8px 24px -6px rgba(16, 152, 148, 0.45);
+    }
+    .btn-turq:hover {
+      background: linear-gradient(135deg, #15B2AD 0%, #109894 100%);
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    .rec-dot {
+      animation: pulseDot 1.4s infinite ease-in-out;
+    }
+    /* Custom dark scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #0E1420; }
+    ::-webkit-scrollbar-thumb { background: #2D3E56; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #3E5475; }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-400/30 selection:text-gold-300">
+
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-50 border-b border-navy-600/70 bg-navy-900/85 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+
+      <!-- Brand Logo (Crowned Shield Concept #2) -->
+      <a href="#top" class="flex items-center gap-3 group shrink-0">
+        <div class="w-11 h-11 flex items-center justify-center rounded-xl bg-navy-800 border border-gold-400/30 group-hover:border-gold-400/70 transition shadow-lg shadow-black/30">
+          <!-- Custom Inline SVG: Regal Crowned Shield with Golden Play Triangle -->
+          <svg viewBox="0 0 64 64" class="w-9 h-9" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="goldGradNav" x1="12" y1="6" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FCE39D"/>
+                <stop offset="50%" stop-color="#E8BC5A"/>
+                <stop offset="100%" stop-color="#B58C35"/>
+              </linearGradient>
+              <linearGradient id="shieldBgNav" x1="32" y1="20" x2="32" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1C293D"/>
+                <stop offset="100%" stop-color="#0E1420"/>
+              </linearGradient>
+            </defs>
+            <!-- Crown -->
+            <path d="M18 18L14 9L24 14L32 6L40 14L50 9L46 18H18Z" fill="url(#goldGradNav)" stroke="#FCE39D" stroke-width="1" stroke-linejoin="round"/>
+            <circle cx="32" cy="5.5" r="1.8" fill="#FCE39D"/>
+            <circle cx="14" cy="8.5" r="1.4" fill="#FCE39D"/>
+            <circle cx="50" cy="8.5" r="1.4" fill="#FCE39D"/>
+            <!-- Shield Outer -->
+            <path d="M14 22C14 21.4 14.4 21 15 21H49C49.6 21 50 21.4 50 22V35C50 47.5 39.5 55.2 32.6 58.2C32.2 58.4 31.8 58.4 31.4 58.2C24.5 55.2 14 47.5 14 35V22Z" fill="url(#shieldBgNav)" stroke="url(#goldGradNav)" stroke-width="2.6"/>
+            <!-- Inner Shield Trim -->
+            <path d="M18 25H46V35C46 44.5 37.8 50.8 32 53.6C26.2 50.8 18 44.5 18 35V25Z" stroke="#48E0C6" stroke-opacity="0.35" stroke-width="1"/>
+            <!-- Golden Play Triangle -->
+            <path d="M27.5 30.5L40.5 38L27.5 45.5V30.5Z" fill="url(#goldGradNav)" stroke="#FCE39D" stroke-width="0.8" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div class="text-base sm:text-lg font-extrabold tracking-wider text-white">CHOSEN PLAYER</div>
+          <div class="text-[10px] sm:text-[11px] font-bold tracking-[0.22em] text-gold-400">THE CORONATION</div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#features" data-i18n="nav_features" class="hover:text-gold-400 transition">יכולות</a>
+        <a href="#showcase" data-i18n="nav_preview" class="hover:text-gold-400 transition">הצצה לממשק</a>
+        <a href="#demo" data-i18n="nav_demo" class="hover:text-gold-400 transition">סרטון הדגמה</a>
+        <a href="#quickstart" data-i18n="nav_quickstart" class="hover:text-gold-400 transition">התחלה מהירה</a>
+        <a href="#faq" data-i18n="nav_faq" class="hover:text-gold-400 transition">שאלות נפוצות</a>
+      </nav>
+
+      <!-- Actions: Language Switcher + Download CTA -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <!-- Language Dropdown -->
+        <div class="relative" id="langDropdownWrap">
+          <button id="langBtn" type="button" aria-haspopup="true" aria-expanded="false"
+            class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-navy-800 hover:bg-navy-700 border border-navy-600 text-xs sm:text-sm font-semibold text-slate-200 transition cursor-pointer">
+            <span id="langBtnLabel">🌐 עברית ▾</span>
+          </button>
+          <div id="langMenu" class="hidden absolute top-full mt-2 end-0 w-36 rounded-xl bg-navy-800 border border-navy-600 shadow-2xl shadow-black/60 py-1.5 z-50">
+            <button type="button" data-set-lang="he" class="w-full px-3.5 py-2 text-start text-sm hover:bg-navy-700 flex items-center justify-between text-slate-200 transition">
+              <span>עברית</span>
+              <span class="lang-check-he text-turq-400 font-bold">✓</span>
+            </button>
+            <button type="button" data-set-lang="en" class="w-full px-3.5 py-2 text-start text-sm hover:bg-navy-700 flex items-center justify-between text-slate-200 transition">
+              <span>English</span>
+              <span class="lang-check-en text-turq-400 font-bold hidden">✓</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Primary Download Button -->
+        <button type="button" onclick="openDownloadModal()"
+          class="btn-gold px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center gap-2 cursor-pointer">
+          <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3"/>
+          </svg>
+          <span data-i18n="nav_download">הורדה v5.1</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobileMenuBtn" type="button" aria-label="Menu"
+          class="lg:hidden p-2.5 rounded-xl bg-navy-800 border border-navy-600 text-slate-200 hover:bg-navy-700 transition">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-navy-600/70 bg-navy-900/95 px-4 py-4 space-y-2">
+      <a href="#features" onclick="closeMobileMenu()" data-i18n="nav_features" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-navy-800">יכולות</a>
+      <a href="#showcase" onclick="closeMobileMenu()" data-i18n="nav_preview" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-navy-800">הצצה לממשק</a>
+      <a href="#demo" onclick="closeMobileMenu()" data-i18n="nav_demo" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-navy-800">סרטון הדגמה</a>
+      <a href="#quickstart" onclick="closeMobileMenu()" data-i18n="nav_quickstart" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-navy-800">התחלה מהירה</a>
+      <a href="#faq" onclick="closeMobileMenu()" data-i18n="nav_faq" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-navy-800">שאלות נפוצות</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-glow relative pt-14 pb-20 sm:pt-20 sm:pb-28 border-b border-navy-600/40">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+
+        <!-- Version Pill -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-navy-800/90 border border-gold-400/35 text-xs sm:text-sm font-medium text-gold-300 mb-7 shadow-lg">
+          <span class="w-2 h-2 rounded-full bg-turq-400"></span>
+          <span data-i18n="hero_pill">v5.1 Portable · Windows 10 / 11 (64-bit) · חינמי ונקי ב-100%</span>
+        </div>
+
+        <!-- Hero Headline -->
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.12] mb-6">
+          <span data-i18n="hero_title_1">המלכת הטלוויזיה</span>
+          <span class="gold-gradient-text" data-i18n="hero_title_2"> שלך.</span>
+        </h1>
+
+        <!-- Value Proposition -->
+        <p data-i18n="hero_subtitle" class="max-w-3xl mx-auto text-base sm:text-xl text-slate-300 leading-relaxed mb-10">
+          נגן Windows מהיר, מודרני ועוצמתי לשרתי Stalker, Xtream Codes ו-M3U — עם לוח שידורים עולמי וספורט חי, ארכיון Catchup עם דילוג מדויק, הקלטות DVR מתוזמנות, פוסטרים ותקצירים מ-IMDb ותרגומים מובנים בעברית וב-50+ שפות. ללא התקנה, עם VLC מובנה ואפס מעקב.
+        </p>
+
+        <!-- Primary CTA Row -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 mb-10">
+          <button type="button" onclick="openDownloadModal()"
+            class="btn-gold w-full sm:w-auto px-7 py-4 rounded-2xl text-base font-extrabold transition flex items-center justify-center gap-2.5 cursor-pointer">
+            <svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3"/>
+            </svg>
+            <span data-i18n="hero_cta_download">הורד Chosen Player v5.1 Portable</span>
+          </button>
+
+          <a href="#demo"
+            class="w-full sm:w-auto px-6 py-4 rounded-2xl bg-navy-800 hover:bg-navy-700 border border-navy-600 text-base font-semibold text-white transition flex items-center justify-center gap-2">
+            <svg class="w-5 h-5 text-turq-400 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M8 5.14v14l11-7-11-7z"/>
+            </svg>
+            <span data-i18n="hero_cta_demo">צפה בהדגמה</span>
+          </a>
+
+          <a href="#support"
+            class="w-full sm:w-auto px-5 py-4 rounded-2xl bg-navy-900/80 hover:bg-navy-800 border border-gold-400/30 text-sm sm:text-base font-semibold text-gold-300 transition flex items-center justify-center gap-2">
+            <span>☕</span>
+            <span data-i18n="hero_cta_coffee">פנקו בקפה</span>
+          </a>
+        </div>
+
+        <!-- Trust Badges Strip -->
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2.5 text-xs sm:text-sm text-slate-400">
+          <span class="flex items-center gap-1.5">
+            <span class="text-turq-400">✓</span>
+            <span data-i18n="badge_portable">נייד — חילוץ ודאבל-קליק</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="text-turq-400">✓</span>
+            <span data-i18n="badge_vlc">מנוע VLC 64-bit מובנה</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="text-turq-400">✓</span>
+            <span data-i18n="badge_privacy">אפס פרסומות ואפס טלמטריה</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="text-turq-400">✓</span>
+            <span data-i18n="badge_bilingual">ממשק עברית / אנגלית מיידי</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE APP UI SHOWCASE ==================== -->
+    <section id="showcase" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span data-i18n="showcase_kicker" class="text-xs font-bold uppercase tracking-[0.2em] text-turq-400">תצוגה אינטראקטיבית</span>
+          <h2 data-i18n="showcase_title" class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-3">הכירו את שולחן העבודה של Chosen Player</h2>
+          <p data-i18n="showcase_desc" class="text-slate-400 text-sm sm:text-base">לחצו על הלשוניות כדי לחקור את שידור החי והספורט, ספריית ה-VOD עם IMDb ותרגומים, וארכיון ה-Catchup וההקלטות.</p>
+        </div>
+
+        <!-- Tab Selector -->
+        <div class="flex flex-wrap justify-center gap-2.5 mb-7" role="tablist">
+          <button type="button" onclick="switchShowcaseTab('live')" id="tab-btn-live"
+            class="showcase-tab px-5 py-2.5 rounded-xl text-sm font-bold transition border cursor-pointer bg-gold-400 text-navy-900 border-gold-400">
+            <span data-i18n="tab_live">📺 שידור חי ו-EPG ספורט</span>
+          </button>
+          <button type="button" onclick="switchShowcaseTab('vod')" id="tab-btn-vod"
+            class="showcase-tab px-5 py-2.5 rounded-xl text-sm font-bold transition border cursor-pointer bg-navy-800 text-slate-300 border-navy-600 hover:border-gold-400/50">
+            <span data-i18n="tab_vod">🎬 VOD, IMDb ותרגומים</span>
+          </button>
+          <button type="button" onclick="switchShowcaseTab('dvr')" id="tab-btn-dvr"
+            class="showcase-tab px-5 py-2.5 rounded-xl text-sm font-bold transition border cursor-pointer bg-navy-800 text-slate-300 border-navy-600 hover:border-gold-400/50">
+            <span data-i18n="tab_dvr">↺ ארכיון Catchup והקלטות DVR</span>
+          </button>
+        </div>
+
+        <!-- Realistic Desktop Window Frame -->
+        <div class="rounded-2xl border border-navy-600 bg-navy-950 shadow-2xl shadow-black/70 overflow-hidden">
+          <!-- Window Title Bar -->
+          <div class="h-10 bg-navy-800 border-b border-navy-600/80 px-4 flex items-center justify-between text-xs">
+            <div class="flex items-center gap-2">
+              <svg viewBox="0 0 64 64" class="w-5 h-5" fill="none">
+                <path d="M18 18L14 9L24 14L32 6L40 14L50 9L46 18H18Z" fill="#E8BC5A"/>
+                <path d="M14 22H50V35C50 47.5 39.5 55.2 32 58.3C24.5 55.2 14 47.5 14 35V22Z" fill="#141D2C" stroke="#E8BC5A" stroke-width="3"/>
+                <path d="M27.5 30.5L40.5 38L27.5 45.5V30.5Z" fill="#E8BC5A"/>
+              </svg>
+              <span class="font-bold text-slate-200">Chosen Player — The Coronation</span>
+              <span class="hidden sm:inline text-slate-500">| v5.1 Portable</span>
+            </div>
+            <div class="flex items-center gap-3 text-slate-400">
+              <span class="hidden sm:inline text-turq-400 font-mono text-[11px]">EPG: 4,942 ch (6 src)</span>
+              <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 1: LIVE TV & SPORTS EPG -->
+          <div id="tab-panel-live" class="p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-4">
+            <!-- Left Channel List -->
+            <div class="lg:col-span-5 rounded-xl bg-navy-900 border border-navy-600/70 p-3.5 space-y-2">
+              <div class="flex items-center justify-between text-xs text-slate-400 pb-2 border-b border-navy-600/60">
+                <span class="font-bold text-white" data-i18n="mock_live_channels">ערוצי ספורט ושידור חי</span>
+                <span class="px-2 py-0.5 rounded bg-turq-500/20 text-turq-300 font-semibold">Live Sports</span>
+              </div>
+              <!-- Channel Rows -->
+              <div class="flex items-center justify-between p-2.5 rounded-lg bg-navy-700/80 border border-turq-400/40">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-turq-400 shrink-0"></span>
+                  <div class="truncate">
+                    <div class="text-sm font-bold text-white truncate">Sport 5 HD <span class="text-turq-400 text-xs ms-1">↺</span></div>
+                    <div class="text-xs text-slate-300 truncate" data-i18n="mock_ch1_prog">ליגת האלופות: אולפן חי</div>
+                  </div>
+                </div>
+                <span class="text-[11px] font-mono text-gold-400 shrink-0">21:45</span>
+              </div>
+
+              <div class="flex items-center justify-between p-2.5 rounded-lg bg-navy-800/60 hover:bg-navy-700/50 transition">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-turq-400 shrink-0"></span>
+                  <div class="truncate">
+                    <div class="text-sm font-semibold text-slate-200 truncate">TNT Sports 1 UK <span class="text-turq-400 text-xs ms-1">↺</span></div>
+                    <div class="text-xs text-slate-400 truncate">Premier League Live Match</div>
+                  </div>
+                </div>
+                <span class="text-[11px] font-mono text-slate-400 shrink-0">22:00</span>
+              </div>
+
+              <div class="flex items-center justify-between p-2.5 rounded-lg bg-navy-800/60 hover:bg-navy-700/50 transition">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-gold-400 shrink-0"></span>
+                  <div class="truncate">
+                    <div class="text-sm font-semibold text-slate-200 truncate">beIN Sports 1 4K <span class="text-turq-400 text-xs ms-1">↺</span></div>
+                    <div class="text-xs text-slate-400 truncate">UEFA Champions League Studio</div>
+                  </div>
+                </div>
+                <span class="text-[11px] font-mono text-slate-400 shrink-0">21:30</span>
+              </div>
+
+              <div class="flex items-center justify-between p-2.5 rounded-lg bg-navy-800/60 hover:bg-navy-700/50 transition">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-turq-400 shrink-0"></span>
+                  <div class="truncate">
+                    <div class="text-sm font-semibold text-slate-200 truncate">Sky Sports F1 UHD</div>
+                    <div class="text-xs text-slate-400 truncate">Grand Prix Qualifying Highlights</div>
+                  </div>
+                </div>
+                <span class="text-[11px] font-mono text-slate-400 shrink-0">21:00</span>
+              </div>
+            </div>
+
+            <!-- Right EPG Timeline & Sports Preview -->
+            <div class="lg:col-span-7 flex flex-col gap-4">
+              <div class="rounded-xl bg-navy-900 border border-navy-600/70 p-4 flex-1">
+                <div class="flex items-center justify-between mb-3">
+                  <div class="text-sm font-bold text-white" data-i18n="mock_epg_timeline">לוח שידורים חי (EPG Timeline)</div>
+                  <span class="text-xs px-2.5 py-0.5 rounded-full bg-rose-500/20 text-rose-300 font-semibold" data-i18n="mock_now_airing">● משודר עכשיו</span>
+                </div>
+                <!-- Timeline Bar -->
+                <div class="relative bg-navy-800 rounded-lg p-3 border border-navy-600/60 overflow-hidden">
+                  <!-- Red Now Indicator Line -->
+                  <div class="absolute top-0 bottom-0 start-[42%] w-0.5 bg-rose-500 z-10 shadow-[0_0_8px_#f43f5e]"></div>
+                  <div class="grid grid-cols-3 gap-2 text-xs">
+                    <div class="p-2 rounded bg-navy-700/60 text-slate-400">
+                      <div class="font-mono text-[10px]">20:00 - 21:00</div>
+                      <div class="font-semibold text-slate-200 truncate" data-i18n="mock_prog_prev">חדשות הספורט</div>
+                    </div>
+                    <div class="p-2 rounded bg-turq-500/25 border border-turq-400/50 text-white">
+                      <div class="font-mono text-[10px] text-turq-300">21:00 - 23:00</div>
+                      <div class="font-bold truncate" data-i18n="mock_prog_curr">ליגת האלופות — שידור חי</div>
+                    </div>
+                    <div class="p-2 rounded bg-navy-700/60 text-slate-400">
+                      <div class="font-mono text-[10px]">23:00 - 00:15</div>
+                      <div class="font-semibold text-slate-200 truncate" data-i18n="mock_prog_next">תקצירי הערב</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Live Sports Quick Strip -->
+                <div class="mt-4 pt-3 border-t border-navy-600/60 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+                  <div class="p-3 rounded-lg bg-navy-800/80 border border-gold-400/25 flex items-center justify-between">
+                    <div>
+                      <div class="text-gold-400 font-bold">⚽ Live Sports Guide</div>
+                      <div class="text-slate-300 mt-0.5" data-i18n="mock_sports_1">סריקה אסינכרונית מהירה של אלפי ערוצים</div>
+                    </div>
+                    <span class="text-turq-400 font-bold">1,200+</span>
+                  </div>
+                  <div class="p-3 rounded-lg bg-navy-800/80 border border-navy-600 flex items-center justify-between">
+                    <div>
+                      <div class="text-white font-bold" data-i18n="mock_epg_map">שיוך EPG ידני קבוע</div>
+                      <div class="text-slate-400 mt-0.5" data-i18n="mock_epg_map_sub">אימות תוכנית חיה + Offset בדקות</div>
+                    </div>
+                    <span class="text-gold-400 font-bold">✓</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: VOD, IMDB & SUBTITLES -->
+          <div id="tab-panel-vod" class="hidden p-4 sm:p-6 space-y-4">
+            <!-- Global Search Bar Mockup -->
+            <div class="relative">
+              <div class="flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-navy-900 border border-turq-400/50">
+                <svg class="w-4 h-4 text-turq-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z"/>
+                </svg>
+                <span class="text-sm text-white font-medium">Ted Lasso</span>
+                <span class="ms-auto text-[11px] px-2 py-0.5 rounded bg-turq-500/20 text-turq-300 font-semibold" data-i18n="mock_vod_autocomplete">השלמה אוטומטית · 4 שרתים</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+              <!-- IMDb Card Mockup -->
+              <div class="lg:col-span-7 rounded-xl bg-navy-900 border border-navy-600/80 p-4 flex flex-col sm:flex-row gap-4">
+                <div class="w-28 h-40 rounded-lg bg-gradient-to-br from-navy-700 via-navy-800 to-navy-950 border border-gold-400/40 shrink-0 flex flex-col items-center justify-center p-2 text-center">
+                  <span class="text-3xl mb-1">🎬</span>
+                  <span class="text-[11px] font-extrabold text-gold-400 tracking-wider">IMDb</span>
+                  <span class="text-xs font-bold text-white mt-0.5">★ 8.8</span>
+                </div>
+                <div class="flex-1 min-w-0 space-y-2">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="text-lg font-extrabold text-white">Ted Lasso</h3>
+                    <span class="text-xs px-2 py-0.5 rounded bg-gold-400/20 text-gold-300 font-bold">2020–2023</span>
+                    <span class="text-xs px-2 py-0.5 rounded bg-navy-700 text-slate-300">Comedy · Drama · Sport</span>
+                  </div>
+                  <p data-i18n="mock_imdb_plot" class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    מאמן פוטבול אמריקאי אופטימי נשכר לאמן קבוצת כדורגל אנגלית בליגה הבכירה, למרות שאין לו שום ניסיון בענף — וכובש את כולם באנושיות ובהומור.
+                  </p>
+                  <div class="flex flex-wrap gap-2 pt-1">
+                    <span class="text-xs px-3 py-1 rounded-lg bg-gold-400/15 border border-gold-400/40 text-gold-300 font-semibold">IMDb ↗</span>
+                    <span class="text-xs px-3 py-1 rounded-lg bg-turq-500/20 border border-turq-400/40 text-turq-300 font-semibold" data-i18n="mock_sub_btn">💬 תרגומים (עברית + 50 שפות)</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Subtitles Engine Panel Mockup -->
+              <div class="lg:col-span-5 rounded-xl bg-navy-900 border border-navy-600/80 p-4 space-y-2.5">
+                <div class="flex items-center justify-between border-b border-navy-600/60 pb-2">
+                  <span class="text-sm font-bold text-white" data-i18n="mock_sub_title">מנוע תרגומים מובנה</span>
+                  <span class="text-[11px] text-turq-400 font-semibold">UTF-8 Auto-Fix</span>
+                </div>
+                <div class="space-y-2 text-xs">
+                  <div class="p-2.5 rounded-lg bg-turq-500/15 border border-turq-400/40 flex items-center justify-between">
+                    <div>
+                      <div class="font-bold text-white">🇮🇱 Hebrew · Wizdom (Direct)</div>
+                      <div class="text-slate-400">Ted.Lasso.S01E01.1080p.WEB.srt</div>
+                    </div>
+                    <span class="text-turq-300 font-bold" data-i18n="mock_loaded">נטען ✓</span>
+                  </div>
+                  <div class="p-2.5 rounded-lg bg-navy-800 flex items-center justify-between">
+                    <div>
+                      <div class="font-semibold text-slate-200">🇮🇱 Hebrew · Telegram @ktuvitrss</div>
+                      <div class="text-slate-400">Instant post & release match</div>
+                    </div>
+                    <span class="text-gold-400">↗</span>
+                  </div>
+                  <div class="p-2.5 rounded-lg bg-navy-800 flex items-center justify-between">
+                    <div>
+                      <div class="font-semibold text-slate-200">🇺🇸 English · OpenSubtitles v3</div>
+                      <div class="text-slate-400">Sync: -0.5s / 0s / +0.5s</div>
+                    </div>
+                    <span class="text-slate-400">SRT</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 3: CATCHUP & DVR RECORDING -->
+          <div id="tab-panel-dvr" class="hidden p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-4">
+            <!-- Player & Precision Seek Bar -->
+            <div class="lg:col-span-7 rounded-xl bg-navy-900 border border-navy-600/80 p-4 flex flex-col justify-between gap-4">
+              <div class="aspect-video rounded-lg bg-gradient-to-br from-navy-800 via-navy-950 to-black border border-navy-600/60 p-4 flex flex-col justify-between relative overflow-hidden">
+                <div class="flex items-center justify-between z-10">
+                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-rose-600/90 text-white text-xs font-bold shadow">
+                    <span class="w-2 h-2 rounded-full bg-white rec-dot"></span>
+                    <span>REC 00:42:18</span>
+                  </span>
+                  <span class="px-2.5 py-1 rounded-full bg-turq-500/25 border border-turq-400/40 text-turq-300 text-xs font-bold">↺ Catchup Archive</span>
+                </div>
+                <div class="text-center my-auto">
+                  <div class="w-12 h-12 rounded-full bg-gold-400/20 border border-gold-400/50 flex items-center justify-center mx-auto mb-2">
+                    <svg class="w-6 h-6 text-gold-400" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  </div>
+                  <div class="text-xs text-slate-400" data-i18n="mock_dvr_fullscreen">פס גלילה מלא ושליטה גם במסך מלא</div>
+                </div>
+                <!-- Precision Seek Slider -->
+                <div class="space-y-1.5 z-10">
+                  <div class="h-2 rounded-full bg-navy-700 overflow-hidden relative">
+                    <div class="h-full w-[58%] bg-gradient-to-r from-turq-500 to-turq-300 rounded-full"></div>
+                  </div>
+                  <div class="flex items-center justify-between text-[11px] font-mono text-slate-300">
+                    <span>« 00:52:10</span>
+                    <span class="text-gold-300">01:30:00 »</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Scheduled DVR Recordings List -->
+            <div class="lg:col-span-5 rounded-xl bg-navy-900 border border-navy-600/80 p-4 space-y-2.5">
+              <div class="flex items-center justify-between border-b border-navy-600/60 pb-2">
+                <span class="text-sm font-bold text-white" data-i18n="mock_dvr_sched">תזמון הקלטות לפי EPG</span>
+                <span class="text-xs text-gold-400 font-semibold">DVR .TS</span>
+              </div>
+              <div class="space-y-2 text-xs">
+                <div class="p-3 rounded-lg bg-rose-500/10 border border-rose-500/35">
+                  <div class="flex justify-between font-bold text-white">
+                    <span data-i18n="mock_rec_1">גמר ליגת האלופות</span>
+                    <span class="text-rose-400" data-i18n="mock_rec_active">מקליט · 1.4 GB</span>
+                  </div>
+                  <div class="text-slate-400 mt-1">Sport 5 HD · 21:45–23:55</div>
+                </div>
+                <div class="p-3 rounded-lg bg-navy-800 border border-navy-600">
+                  <div class="flex justify-between font-bold text-slate-200">
+                    <span data-i18n="mock_rec_2">תוכנית הבוקר</span>
+                    <span class="text-gold-400" data-i18n="mock_rec_queued">מתוזמן</span>
+                  </div>
+                  <div class="text-slate-400 mt-1">Kan 11 HD · 07:00–09:00</div>
+                </div>
+                <div class="p-3 rounded-lg bg-navy-800 border border-navy-600">
+                  <div class="flex justify-between font-bold text-slate-200">
+                    <span data-i18n="mock_rec_3">סרט דוקומנטרי מהארכיון</span>
+                    <span class="text-turq-400" data-i18n="mock_rec_done">הושלם ✓</span>
+                  </div>
+                  <div class="text-slate-400 mt-1">National Geographic · 840 MB</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8 FEATURES GRID ==================== -->
+    <section id="features" class="py-16 sm:py-24 border-t border-navy-600/40 bg-navy-950/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span data-i18n="feat_kicker" class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">כל מה שנגן IPTV אמיתי צריך</span>
+          <h2 data-i18n="feat_title" class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-3">נבנה מהשטח לחוויית צפייה מושלמת</h2>
+          <p data-i18n="feat_subtitle" class="text-slate-400 text-sm sm:text-base">שילוב של מהירות, יציבות ויכולות מתקדמות שלא תמצאו בנגנים גנריים.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Feature 1 -->
+          <div class="glass-card rounded-2xl p-6 transition">
+            <div class="w-11 h-11 rounded-xl bg-gold-400/15 border border-gold-400/30 flex items-center justify-center text-gold-400 mb-4">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2"/></svg>
+            </div>
+            <h3 data-i18n="f1_title" class="text-lg font-bold text-white mb-2">תמיכה רב-פרוטוקולית</h3>
+            <p data-i18n="f1_desc" class="text-sm text-slate-400 leading-relaxed">חיבור מקביל לשרתי Stalker / Ministra (כולל פרופיל MAG250 מלא), Xtream Codes וקובצי/קישורי M3U.</p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="glass-card rounded-2xl p-6 transition">
+            <div class="w-11 h-11 rounded-xl bg-turq-500/15 border border-turq-400/30 flex items-center justify-center text-turq-400 mb-4">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+            </div>
+            <h3 data-i18n="f2_title" class="text-lg font-bold text-white mb-2">EPG עולמי ולוח ספורט חי</h3>
+            <p data-i18n="f2_desc" class="text-sm text-slate-400 leading-relaxed">התאמה אוטומטית מהירה מאלפי מקורות XMLTV, שיוך ידני קבוע, וחלון Live Sports אסינכרוני לשידורי הספורט של עכשיו.</p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="glass-card rounded-2xl p-6 transition">
+            <div class="w-11 h-11 rounded-xl bg-gold-400/15 border border-gold-400/30 flex items-center justify-center text-gold-400 mb-4">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 data-i18n="f3_title" class="text-lg font-bold text-white mb-2">ארכיון Catchup ודילוג מדויק</h3>
+            <p data-i18n="f3_desc" class="text-sm text-slate-400 leading-relaxed">צפייה בתוכניות שכבר שודרו עם פס גלילה פעיל, תצוגת שעה בריחוף ודילוג קדימה/אחורה גם בחלון וגם במסך מלא.</p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="glass-card rounded-2xl p-6 transition">
+            <div class="w-11 h-11 rounded-xl bg-rose-500/15 border border-rose-400/30 flex items-center justify-center text-rose-400 mb-4">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+            </div>
+            <h3 data-i18n="f4_title" class="text-lg font-bold text-white mb-2">הקלטה חיה ותזמון DVR</h3>
+            <p data-i18n="f4_desc" class="text-sm text-slate-400 leading-relaxed">הקלטה בלחיצה אחת או תזמון אוטומטי לפי לוח ה-EPG העתידי (כולל שוליים לפני/אחרי) וניגון ההקלטות ישירות בנגן.</p>
+          </div>
+
+          <!-- Feature 5 -->
+          <div class="glass-card rounded-2xl p-6 transition">
+            <div class="w-11 h-11 rounded-xl bg-turq-500/15 border border-turq-400/30 flex items-center justify-center text-turq-400 mb-4">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4M4 20h16a1 1 0 001-1V5a1 1 0 00-1-1H4a1 1 0 00-1 1v14a1 1 0 001 1z"/></svg>
+            </div>
+            <h3 data-i18n="f5_title" class="text-lg font-bold text-white mb-2">VOD וסדרות עם IMDb</h3>
+            <p data-i18n="f5_desc" class="text-sm text-slate-400 leading-relaxed">שליפה אוטומטית של פוסטרים באיכות גבוהה, דירוגי IMDb, תקצירים, ז'אנרים ושחקנים — ללא צורך במפתח API.</p>
+          </div>
+
+          <!-- Feature 6 -->
+          <div class="glass-card rounded-2xl p-6 transition">
+            <div class="w-11 h-11 rounded-xl bg-gold-400/15 border border-gold-400/30 flex items-center justify-center text-gold-400 mb-4">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z"/></svg>
+            </div>
+            <h3 data-i18n="f6_title" class="text-lg font-bold text-white mb-2">חיפוש כללי חכם בין שרתים</h3>
+            <p data-i18n="f6_desc" class="text-sm text-slate-400 leading-relaxed">השלמה אוטומטית בזמן ההקלדה וחיפוש מקביל בכל השרתים המחוברים כדי למצוא מיד איפה קיימת כל סדרה או סרט.</p>
+          </div>
+
+          <!-- Feature 7 -->
+          <div class="glass-card rounded-2xl p-6 transition">
+            <div class="w-11 h-11 rounded-xl bg-turq-500/15 border border-turq-400/30 flex items-center justify-center text-turq-400 mb-4">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"/></svg>
+            </div>
+            <h3 data-i18n="f7_title" class="text-lg font-bold text-white mb-2">מנוע תרגומים רב-שפתי</h3>
+            <p data-i18n="f7_desc" class="text-sm text-slate-400 leading-relaxed">חיפוש והורדה מ-Wizdom, OpenSubtitles, YIFY וערוצי טלגרם (@ktuvitrss, @SubsZoneRss), תיקון קידוד עברית וסנכרון חי.</p>
+          </div>
+
+          <!-- Feature 8 -->
+          <div class="glass-card rounded-2xl p-6 transition">
+            <div class="w-11 h-11 rounded-xl bg-gold-400/15 border border-gold-400/30 flex items-center justify-center text-gold-400 mb-4">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+            </div>
+            <h3 data-i18n="f8_title" class="text-lg font-bold text-white mb-2">פרטיות מלאה, נייד ודו-לשוני</h3>
+            <p data-i18n="f8_desc" class="text-sm text-slate-400 leading-relaxed">אפס טלמטריה, שמירת סיסמאות מוצפנת מקומית (DPAPI), VLC 64-bit מובנה והחלפת שפה מיידית עברית/אנגלית.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DEMO VIDEO SECTION ==================== -->
+    <section id="demo" class="py-16 sm:py-24 border-t border-navy-600/40">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span data-i18n="demo_kicker" class="text-xs font-bold uppercase tracking-[0.2em] text-turq-400">ראו את זה בפעולה</span>
+          <h2 data-i18n="demo_title" class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-3">סרטון הדגמה קצר</h2>
+          <p data-i18n="demo_desc" class="text-slate-400 text-sm sm:text-base">הצצה של 90 שניות אל ה-EPG, הארכיון, הפוסטרים מ-IMDb ומנוע התרגומים המובנה.</p>
+        </div>
+
+        <!-- 16:9 Cinema Frame -->
+        <div id="videoContainer" class="relative aspect-video rounded-2xl overflow-hidden border border-gold-400/35 bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 shadow-2xl shadow-black/70 group">
+          <!-- Play Overlay / Storyboard -->
+          <div id="videoPlaceholder" class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
+            <button type="button" onclick="playDemoVideo()"
+              class="w-20 h-20 rounded-full btn-gold flex items-center justify-center mb-5 transition transform group-hover:scale-105 cursor-pointer"
+              aria-label="Play Demo">
+              <svg class="w-9 h-9 ms-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            <h3 data-i18n="demo_card_title" class="text-xl sm:text-2xl font-extrabold text-white mb-2">Chosen Player v5.1 — סיור מהיר</h3>
+            <p id="demoPlaceholderNote" data-i18n="demo_card_note" class="text-xs sm:text-sm text-slate-400 max-w-lg">
+              כדי להטמיע כאן את סרטון ה-YouTube שלך, הדבק את מזהה הסרטון ב-SITE_CONFIG.youtubeVideoId בראש הקוד.
+            </p>
+            <!-- Mini Storyboard Chapters -->
+            <div class="mt-6 flex flex-wrap justify-center gap-2 text-[11px] sm:text-xs text-slate-300">
+              <span class="px-3 py-1 rounded-full bg-navy-800/90 border border-navy-600">0:00 Live TV &amp; EPG</span>
+              <span class="px-3 py-1 rounded-full bg-navy-800/90 border border-navy-600">0:25 Catchup &amp; DVR</span>
+              <span class="px-3 py-1 rounded-full bg-navy-800/90 border border-navy-600">0:50 VOD &amp; IMDb</span>
+              <span class="px-3 py-1 rounded-full bg-navy-800/90 border border-navy-600">1:15 Subtitles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3-STEP QUICK START ==================== -->
+    <section id="quickstart" class="py-16 sm:py-24 border-t border-navy-600/40 bg-navy-950/40">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span data-i18n="qs_kicker" class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">בלי התקנות ובלי PowerShell</span>
+          <h2 data-i18n="qs_title" class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-3">מתחילים לצפות ב-3 צעדים פשוטים</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Step 1 -->
+          <div class="glass-card rounded-2xl p-6 relative">
+            <div class="w-10 h-10 rounded-xl bg-gold-400 text-navy-900 font-black text-lg flex items-center justify-center mb-4">1</div>
+            <h3 data-i18n="qs1_title" class="text-lg font-bold text-white mb-2">הורדה וחילוץ ה-ZIP</h3>
+            <p data-i18n="qs1_desc" class="text-sm text-slate-400 leading-relaxed">
+              הורידו את <code class="text-gold-300 font-mono text-xs">ChosenPlayer-Portable-v5.1.zip</code> וחלצו את כל התיקייה למחשב (למשל לשולחן העבודה). אל תריצו מתוך התצוגה המקדימה של ה-ZIP.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="glass-card rounded-2xl p-6 relative">
+            <div class="w-10 h-10 rounded-xl bg-turq-400 text-navy-900 font-black text-lg flex items-center justify-center mb-4">2</div>
+            <h3 data-i18n="qs2_title" class="text-lg font-bold text-white mb-2">דאבל-קליק על ChosenPlayer.exe</h3>
+            <p data-i18n="qs2_desc" class="text-sm text-slate-400 leading-relaxed">
+              התוכנה נפתחת מיד עם VLC מובנה. בהפעלה ראשונה ב-SmartScreen לחצו <strong>מידע נוסף ← הפעל בכל זאת</strong>. ניתן גם להריץ את <code class="text-turq-300 font-mono text-xs">Create-Desktop-Shortcut.vbs</code> ליצירת אייקון על שולחן העבודה.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="glass-card rounded-2xl p-6 relative">
+            <div class="w-10 h-10 rounded-xl bg-gold-400 text-navy-900 font-black text-lg flex items-center justify-center mb-4">3</div>
+            <h3 data-i18n="qs3_title" class="text-lg font-bold text-white mb-2">הוסיפו את השרתים שלכם</h3>
+            <p data-i18n="qs3_desc" class="text-sm text-slate-400 leading-relaxed">
+              לחצו על <strong>+ הוסף שרת</strong> והזינו את פרטי ה-Stalker, Xtream Codes או ה-M3U שלכם. כל ההגדרות נשמרות מקומית ופרטית על המחשב שלכם בלבד.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SUPPORT / BUY ME A COFFEE ==================== -->
+    <section id="support" class="py-14 sm:py-20 border-t border-navy-600/40">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl p-8 sm:p-10 bg-gradient-to-br from-navy-800 via-navy-800 to-navy-900 border border-gold-400/35 text-center shadow-2xl">
+          <div class="text-4xl mb-3">☕</div>
+          <h2 data-i18n="sup_title" class="text-2xl sm:text-3xl font-extrabold text-white mb-3">אהבתם את Chosen Player?</h2>
+          <p data-i18n="sup_desc" class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed mb-7">
+            הנגן חינמי לגמרי, נקי מפרסומות ונבנה באהבה ובתשוקה לטלוויזיה איכותית. אם התוכנה משדרגת לכם את הצפייה, אפשר לתמוך בהמשך הפיתוח ולפנק בקפה.
+          </p>
+          <button type="button" onclick="openSupportLink()"
+            class="btn-gold px-7 py-3.5 rounded-2xl text-sm sm:text-base font-extrabold transition inline-flex items-center gap-2 cursor-pointer">
+            <span>☕</span>
+            <span data-i18n="sup_btn">פנקו בקפה / תמיכה בפיתוח</span>
+          </button>
+          <p id="supportNotice" class="hidden mt-3 text-xs text-turq-300"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ ACCORDION ==================== -->
+    <section id="faq" class="py-16 sm:py-24 border-t border-navy-600/40 bg-navy-950/40">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <span data-i18n="faq_kicker" class="text-xs font-bold uppercase tracking-[0.2em] text-turq-400">תשובות קצרות וברורות</span>
+          <h2 data-i18n="faq_title" class="text-3xl sm:text-4xl font-extrabold text-white mt-2">שאלות נפוצות</h2>
+        </div>
+
+        <div class="space-y-3" id="faqList">
+          <!-- FAQ 1 -->
+          <div class="glass-card rounded-2xl overflow-hidden">
+            <button type="button" onclick="toggleFaq(0)" class="w-full px-6 py-4 text-start flex items-center justify-between gap-4 cursor-pointer">
+              <span data-i18n="faq1_q" class="font-bold text-white text-sm sm:text-base">למה מופיע חלון כחול של Windows SmartScreen בהפעלה הראשונה?</span>
+              <span class="faq-icon text-gold-400 text-xl font-bold transition-transform">+</span>
+            </button>
+            <div class="faq-body hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-navy-600/50 pt-3" data-i18n="faq1_a">
+              מאחר ש-Chosen Player היא תוכנה עצמאית וחינמית ללא תעודת חתימה מסחרית בתשלום של מיקרוסופט, Windows מציגה התראת זהירות בהפעלה הראשונה. פשוט לחצו על "מידע נוסף" (More info) ואז "הפעל בכל זאת" (Run anyway) — ו-Windows תזכור את הבחירה שלכם.
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="glass-card rounded-2xl overflow-hidden">
+            <button type="button" onclick="toggleFaq(1)" class="w-full px-6 py-4 text-start flex items-center justify-between gap-4 cursor-pointer">
+              <span data-i18n="faq2_q" class="font-bold text-white text-sm sm:text-base">האם התוכנה מגיעה עם ערוצים, סרטים או רשימות צפייה?</span>
+              <span class="faq-icon text-gold-400 text-xl font-bold transition-transform">+</span>
+            </button>
+            <div class="faq-body hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-navy-600/50 pt-3" data-i18n="faq2_a">
+              לא. Chosen Player היא תוכנת נגן מדיה בלבד ומגיעה ריקה לחלוטין מתוכן. עליכם להוסיף את פרטי השרתים או רשימות ה-M3U הפרטיות שלכם.
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="glass-card rounded-2xl overflow-hidden">
+            <button type="button" onclick="toggleFaq(2)" class="w-full px-6 py-4 text-start flex items-center justify-between gap-4 cursor-pointer">
+              <span data-i18n="faq3_q" class="font-bold text-white text-sm sm:text-base">האם צריך להתקין VLC או .NET בנפרד?</span>
+              <span class="faq-icon text-gold-400 text-xl font-bold transition-transform">+</span>
+            </button>
+            <div class="faq-body hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-navy-600/50 pt-3" data-i18n="faq3_a">
+              לא! החבילה הניידת (Portable) כוללת בתוכה את ספריות ה-VLC (64-bit) הנדרשות, ו-.NET Framework 4.8 כבר מותקן מראש בכל מחשב Windows 10 ו-Windows 11.
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="glass-card rounded-2xl overflow-hidden">
+            <button type="button" onclick="toggleFaq(3)" class="w-full px-6 py-4 text-start flex items-center justify-between gap-4 cursor-pointer">
+              <span data-i18n="faq4_q" class="font-bold text-white text-sm sm:text-base">איפה נשמרים השרתים, הסיסמאות והמועדפים שלי?</span>
+              <span class="faq-icon text-gold-400 text-xl font-bold transition-transform">+</span>
+            </button>
+            <div class="faq-body hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-navy-600/50 pt-3" data-i18n="faq4_a">
+              הכול נשמר אך ורק מקומית במחשב שלך (בתוך תיקיית הנתונים הפרטית של המשתמש ב-Windows), עם הצפנת סיסמאות מובנית (DPAPI). שום מידע אינו נשלח לשרתים חיצוניים.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== LEGAL DISCLAIMER & FOOTER ==================== -->
+  <footer class="border-t border-navy-600/70 bg-navy-950 py-12 text-xs sm:text-sm text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div class="p-4 sm:p-5 rounded-2xl bg-navy-900 border border-navy-600/60 leading-relaxed">
+        <strong class="text-gold-400" data-i18n="legal_title">הבהרה משפטית:</strong>
+        <span data-i18n="legal_body">
+          Chosen Player היא תוכנת נגן מדיה בלבד. האתר והתוכנה אינם מספקים, מארחים, מפיצים או מוכרים ערוצי טלוויזיה, סרטים, סדרות, רשימות שידור או כל תוכן המוגן בזכויות יוצרים. האחריות המלאה על התכנים והמקורות שמוזנים לנגן חלה על המשתמש בלבד.
+        </span>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2 border-t border-navy-600/40">
+        <div class="flex items-center gap-2.5">
+          <span class="font-extrabold text-white tracking-wider">CHOSEN PLAYER</span>
+          <span class="text-gold-400 text-xs font-bold tracking-widest">THE CORONATION</span>
+        </div>
+        <div class="text-center sm:text-end text-xs text-slate-500">
+          <span data-i18n="vlc_credit">מבוסס על ספריות LibVLC של VideoLAN ברישיון LGPL v2.1.</span>
+          <span class="mx-1.5">·</span>
+          <span>© 2026 Chosen Player</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== DOWNLOAD MODAL ==================== -->
+  <div id="downloadModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm" role="dialog" aria-modal="true">
+    <div class="w-full max-w-lg rounded-3xl bg-navy-800 border border-gold-400/40 shadow-2xl overflow-hidden">
+      <div class="px-6 py-5 border-b border-navy-600 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="text-xl">👑</span>
+          <h3 data-i18n="modal_title" class="text-lg font-extrabold text-white">הורדת Chosen Player v5.1</h3>
+        </div>
+        <button type="button" onclick="closeDownloadModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-navy-700 transition cursor-pointer" aria-label="Close">✕</button>
+      </div>
+
+      <div class="p-6 space-y-4">
+        <div class="p-4 rounded-xl bg-navy-900 border border-navy-600 space-y-2 text-sm">
+          <div class="flex justify-between">
+            <span class="text-slate-400" data-i18n="modal_file_lbl">שם הקובץ:</span>
+            <span id="modalFileName" class="font-mono font-bold text-gold-300">ChosenPlayer-Portable-v5.1.zip</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-slate-400" data-i18n="modal_sys_lbl">מערכת הפעלה:</span>
+            <span class="font-semibold text-white">Windows 10 / 11 (64-bit)</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-slate-400" data-i18n="modal_inc_lbl">כלול בחבילה:</span>
+            <span class="font-semibold text-turq-300" data-i18n="modal_inc_val">ChosenPlayer.exe + VLC 64-bit</span>
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-gold-400/10 border border-gold-400/30 text-xs text-gold-200 leading-relaxed">
+          <strong data-i18n="modal_tip_title">טיפ להפעלה ראשונה (SmartScreen):</strong>
+          <span data-i18n="modal_tip_body">חלצו את כל התיקייה מה-ZIP והריצו את ChosenPlayer.exe. אם יופיע חלון כחול של Windows, לחצו "מידע נוסף" ← "הפעל בכל זאת".</span>
+        </div>
+
+        <div id="downloadStatusMsg" class="hidden p-3 rounded-xl bg-turq-500/15 border border-turq-400/40 text-xs text-turq-200"></div>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-1">
+          <button type="button" onclick="triggerActualDownload()"
+            class="btn-gold flex-1 py-3.5 px-5 rounded-xl text-sm font-extrabold transition flex items-center justify-center gap-2 cursor-pointer">
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3"/>
+            </svg>
+            <span data-i18n="modal_dl_btn">התחל הורדה ישירה</span>
+          </button>
+          <button type="button" onclick="closeDownloadModal()"
+            class="py-3.5 px-5 rounded-xl bg-navy-700 hover:bg-navy-600 text-sm font-semibold text-slate-200 transition cursor-pointer"
+            data-i18n="modal_close">סגור</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CONFIGURATION & INTERACTIVITY SCRIPT ==================== -->
+  <script>
+    /**
+     * =========================================================================
+     * SITE_CONFIG — ערוך כאן את הקישורים האמיתיים שלך תוך שנייה אחת:
+     * 1. downloadUrl: הדבק את קישור ההורדה הישיר (מ-GitHub Releases / Google Drive).
+     * 2. youtubeVideoId: הדבק את מזהה סרטון ה-YouTube (למשל "dQw4w9WgXcQ").
+     * 3. supportUrl: הדבק את קישור ה-Buy Me a Coffee / PayPal שלך.
+     * =========================================================================
+     */
+    const SITE_CONFIG = {
+      version: "5.1",
+      fileName: "ChosenPlayer-Portable-v5.1.zip",
+      downloadUrl: "https://github.com/therealpuglatz/chosen-player/releases/download/v5.1/ChosenPlayer-Portable-v5.1.zip",        // Example: "https://github.com/YOUR_USER/chosen-player/releases/download/v5.1/ChosenPlayer-Portable-v5.1.zip"
+      youtubeVideoId: "",     // Example: "YOUR_YOUTUBE_ID"
+      supportUrl: ""          // Example: "https://buymeacoffee.com/YOUR_NAME"
+    };
+
+    // Bilingual dictionary (Hebrew RTL default + English LTR)
+    const TRANSLATIONS = {
+      he: {
+        nav_features: "יכולות",
+        nav_preview: "הצצה לממשק",
+        nav_demo: "סרטון הדגמה",
+        nav_quickstart: "התחלה מהירה",
+        nav_faq: "שאלות נפוצות",
+        nav_download: "הורדה v5.1",
+        hero_pill: "v5.1 Portable · Windows 10 / 11 (64-bit) · חינמי ונקי ב-100%",
+        hero_title_1: "המלכת הטלוויזיה",
+        hero_title_2: " שלך.",
+        hero_subtitle: "נגן Windows מהיר, מודרני ועוצמתי לשרתי Stalker, Xtream Codes ו-M3U — עם לוח שידורים עולמי וספורט חי, ארכיון Catchup עם דילוג מדויק, הקלטות DVR מתוזמנות, פוסטרים ותקצירים מ-IMDb ותרגומים מובנים בעברית וב-50+ שפות. ללא התקנה, עם VLC מובנה ואפס מעקב.",
+        hero_cta_download: "הורד Chosen Player v5.1 Portable",
+        hero_cta_demo: "צפה בהדגמה",
+        hero_cta_coffee: "פנקו בקפה",
+        badge_portable: "נייד — חילוץ ודאבל-קליק",
+        badge_vlc: "מנוע VLC 64-bit מובנה",
+        badge_privacy: "אפס פרסומות ואפס טלמטריה",
+        badge_bilingual: "ממשק עברית / אנגלית מיידי",
+        showcase_kicker: "תצוגה אינטראקטיבית",
+        showcase_title: "הכירו את שולחן העבודה של Chosen Player",
+        showcase_desc: "לחצו על הלשוניות כדי לחקור את שידור החי והספורט, ספריית ה-VOD עם IMDb ותרגומים, וארכיון ה-Catchup וההקלטות.",
+        tab_live: "📺 שידור חי ו-EPG ספורט",
+        tab_vod: "🎬 VOD, IMDb ותרגומים",
+        tab_dvr: "↺ ארכיון Catchup והקלטות DVR",
+        mock_live_channels: "ערוצי ספורט ושידור חי",
+        mock_ch1_prog: "ליגת האלופות: אולפן חי",
+        mock_epg_timeline: "לוח שידורים חי (EPG Timeline)",
+        mock_now_airing: "● משודר עכשיו",
+        mock_prog_prev: "חדשות הספורט",
+        mock_prog_curr: "ליגת האלופות — שידור חי",
+        mock_prog_next: "תקצירי הערב",
+        mock_sports_1: "סריקה אסינכרונית מהירה של אלפי ערוצים",
+        mock_epg_map: "שיוך EPG ידני קבוע",
+        mock_epg_map_sub: "אימות תוכנית חיה + Offset בדקות",
+        mock_vod_autocomplete: "השלמה אוטומטית · 4 שרתים",
+        mock_imdb_plot: "מאמן פוטבול אמריקאי אופטימי נשכר לאמן קבוצת כדורגל אנגלית בליגה הבכירה, למרות שאין לו שום ניסיון בענף — וכובש את כולם באנושיות ובהומור.",
+        mock_sub_btn: "💬 תרגומים (עברית + 50 שפות)",
+        mock_sub_title: "מנוע תרגומים מובנה",
+        mock_loaded: "נטען ✓",
+        mock_dvr_fullscreen: "פס גלילה מלא ושליטה גם במסך מלא",
+        mock_dvr_sched: "תזמון הקלטות לפי EPG",
+        mock_rec_1: "גמר ליגת האלופות",
+        mock_rec_active: "מקליט · 1.4 GB",
+        mock_rec_2: "תוכנית הבוקר",
+        mock_rec_queued: "מתוזמן",
+        mock_rec_3: "סרט דוקומנטרי מהארכיון",
+        mock_rec_done: "הושלם ✓",
+        feat_kicker: "כל מה שנגן IPTV אמיתי צריך",
+        feat_title: "נבנה מהשטח לחוויית צפייה מושלמת",
+        feat_subtitle: "שילוב של מהירות, יציבות ויכולות מתקדמות שלא תמצאו בנגנים גנריים.",
+        f1_title: "תמיכה רב-פרוטוקולית",
+        f1_desc: "חיבור מקביל לשרתי Stalker / Ministra (כולל פרופיל MAG250 מלא), Xtream Codes וקובצי/קישורי M3U.",
+        f2_title: "EPG עולמי ולוח ספורט חי",
+        f2_desc: "התאמה אוטומטית מהירה מאלפי מקורות XMLTV, שיוך ידני קבוע, וחלון Live Sports אסינכרוני לשידורי הספורט של עכשיו.",
+        f3_title: "ארכיון Catchup ודילוג מדויק",
+        f3_desc: "צפייה בתוכניות שכבר שודרו עם פס גלילה פעיל, תצוגת שעה בריחוף ודילוג קדימה/אחורה גם בחלון וגם במסך מלא.",
+        f4_title: "הקלטה חיה ותזמון DVR",
+        f4_desc: "הקלטה בלחיצה אחת או תזמון אוטומטי לפי לוח ה-EPG העתידי (כולל שוליים לפני/אחרי) וניגון ההקלטות ישירות בנגן.",
+        f5_title: "VOD וסדרות עם IMDb",
+        f5_desc: "שליפה אוטומטית של פוסטרים באיכות גבוהה, דירוגי IMDb, תקצירים, ז'אנרים ושחקנים — ללא צורך במפתח API.",
+        f6_title: "חיפוש כללי חכם בין שרתים",
+        f6_desc: "השלמה אוטומטית בזמן ההקלדה וחיפוש מקביל בכל השרתים המחוברים כדי למצוא מיד איפה קיימת כל סדרה או סרט.",
+        f7_title: "מנוע תרגומים רב-שפתי",
+        f7_desc: "חיפוש והורדה מ-Wizdom, OpenSubtitles, YIFY וערוצי טלגרם (@ktuvitrss, @SubsZoneRss), תיקון קידוד עברית וסנכרון חי.",
+        f8_title: "פרטיות מלאה, נייד ודו-לשוני",
+        f8_desc: "אפס טלמטריה, שמירת סיסמאות מוצפנת מקומית (DPAPI), VLC 64-bit מובנה והחלפת שפה מיידית עברית/אנגלית.",
+        demo_kicker: "ראו את זה בפעולה",
+        demo_title: "סרטון הדגמה קצר",
+        demo_desc: "הצצה של 90 שניות אל ה-EPG, הארכיון, הפוסטרים מ-IMDb ומנוע התרגומים המובנה.",
+        demo_card_title: "Chosen Player v5.1 — סיור מהיר",
+        demo_card_note: "כדי להטמיע כאן את סרטון ה-YouTube שלך, הדבק את מזהה הסרטון ב-SITE_CONFIG.youtubeVideoId בראש הקוד.",
+        qs_kicker: "בלי התקנות ובלי PowerShell",
+        qs_title: "מתחילים לצפות ב-3 צעדים פשוטים",
+        qs1_title: "הורדה וחילוץ ה-ZIP",
+        qs1_desc: "הורידו את ChosenPlayer-Portable-v5.1.zip וחלצו את כל התיקייה למחשב (למשל לשולחן העבודה). אל תריצו מתוך התצוגה המקדימה של ה-ZIP.",
+        qs2_title: "דאבל-קליק על ChosenPlayer.exe",
+        qs2_desc: "התוכנה נפתחת מיד עם VLC מובנה. בהפעלה ראשונה ב-SmartScreen לחצו מידע נוסף ← הפעל בכל זאת. ניתן גם להריץ את Create-Desktop-Shortcut.vbs ליצירת אייקון על שולחן העבודה.",
+        qs3_title: "הוסיפו את השרתים שלכם",
+        qs3_desc: "לחצו על + הוסף שרת והזינו את פרטי ה-Stalker, Xtream Codes או ה-M3U שלכם. כל ההגדרות נשמרות מקומית ופרטית על המחשב שלכם בלבד.",
+        sup_title: "אהבתם את Chosen Player?",
+        sup_desc: "הנגן חינמי לגמרי, נקי מפרסומות ונבנה באהבה ובתשוקה לטלוויזיה איכותית. אם התוכנה משדרגת לכם את הצפייה, אפשר לתמוך בהמשך הפיתוח ולפנק בקפה.",
+        sup_btn: "פנקו בקפה / תמיכה בפיתוח",
+        faq_kicker: "תשובות קצרות וברורות",
+        faq_title: "שאלות נפוצות",
+        faq1_q: "למה מופיע חלון כחול של Windows SmartScreen בהפעלה הראשונה?",
+        faq1_a: "מאחר ש-Chosen Player היא תוכנה עצמאית וחינמית ללא תעודת חתימה מסחרית בתשלום של מיקרוסופט, Windows מציגה התראת זהירות בהפעלה הראשונה. פשוט לחצו על \"מידע נוסף\" (More info) ואז \"הפעל בכל זאת\" (Run anyway) — ו-Windows תזכור את הבחירה שלכם.",
+        faq2_q: "האם התוכנה מגיעה עם ערוצים, סרטים או רשימות צפייה?",
+        faq2_a: "לא. Chosen Player היא תוכנת נגן מדיה בלבד ומגיעה ריקה לחלוטין מתוכן. עליכם להוסיף את פרטי השרתים או רשימות ה-M3U הפרטיות שלכם.",
+        faq3_q: "האם צריך להתקין VLC או .NET בנפרד?",
+        faq3_a: "לא! החבילה הניידת (Portable) כוללת בתוכה את ספריות ה-VLC (64-bit) הנדרשות, ו-.NET Framework 4.8 כבר מותקן מראש בכל מחשב Windows 10 ו-Windows 11.",
+        faq4_q: "איפה נשמרים השרתים, הסיסמאות והמועדפים שלי?",
+        faq4_a: "הכול נשמר אך ורק מקומית במחשב שלך (בתוך תיקיית הנתונים הפרטית של המשתמש ב-Windows), עם הצפנת סיסמאות מובנית (DPAPI). שום מידע אינו נשלח לשרתים חיצוניים.",
+        legal_title: "הבהרה משפטית:",
+        legal_body: "Chosen Player היא תוכנת נגן מדיה בלבד. האתר והתוכנה אינם מספקים, מארחים, מפיצים או מוכרים ערוצי טלוויזיה, סרטים, סדרות, רשימות שידור או כל תוכן המוגן בזכויות יוצרים. האחריות המלאה על התכנים והמקורות שמוזנים לנגן חלה על המשתמש בלבד.",
+        vlc_credit: "מבוסס על ספריות LibVLC של VideoLAN ברישיון LGPL v2.1.",
+        modal_title: "הורדת Chosen Player v5.1",
+        modal_file_lbl: "שם הקובץ:",
+        modal_sys_lbl: "מערכת הפעלה:",
+        modal_inc_lbl: "כלול בחבילה:",
+        modal_inc_val: "ChosenPlayer.exe + VLC 64-bit",
+        modal_tip_title: "טיפ להפעלה ראשונה (SmartScreen):",
+        modal_tip_body: "חלצו את כל התיקייה מה-ZIP והריצו את ChosenPlayer.exe. אם יופיע חלון כחול של Windows, לחצו \"מידע נוסף\" ← \"הפעל בכל זאת\".",
+        modal_dl_btn: "התחל הורדה ישירה",
+        modal_close: "סגור",
+        dl_not_configured: "קישור ההורדה עדיין לא הוגדר. הדבק את קישור ה-ZIP (מ-GitHub Releases או Google Drive) בתוך SITE_CONFIG.downloadUrl בקובץ index.html.",
+        dl_started: "ההורדה החלה! בדקו את תיקיית ההורדות שלכם.",
+        sup_not_configured: "כדי להפעיל את הכפתור, הדבק את קישור ה-Buy Me a Coffee / PayPal שלך ב-SITE_CONFIG.supportUrl."
+      },
+      en: {
+        nav_features: "Features",
+        nav_preview: "Interactive Preview",
+        nav_demo: "Demo Video",
+        nav_quickstart: "Quick Start",
+        nav_faq: "FAQ",
+        nav_download: "Download v5.1",
+        hero_pill: "v5.1 Portable · Windows 10 / 11 (64-bit) · 100% Free & Clean",
+        hero_title_1: "Crowning Your",
+        hero_title_2: " Television.",
+        hero_subtitle: "A fast, modern native Windows player for Stalker, Xtream Codes & M3U — featuring Global Sports EPG, Catchup Archive with precision seeking, EPG-scheduled DVR recording, automatic IMDb VOD cards, and built-in Hebrew & 50+ language subtitles. Zero installation, VLC bundled, zero tracking.",
+        hero_cta_download: "Download Chosen Player v5.1 Portable",
+        hero_cta_demo: "Watch Demo",
+        hero_cta_coffee: "Buy Me a Coffee",
+        badge_portable: "Portable — Extract & Double-Click",
+        badge_vlc: "64-bit VLC Engine Bundled",
+        badge_privacy: "Zero Ads & Zero Telemetry",
+        badge_bilingual: "Instant Hebrew / English UI",
+        showcase_kicker: "INTERACTIVE PREVIEW",
+        showcase_title: "Explore the Chosen Player Workspace",
+        showcase_desc: "Click the tabs below to preview Live TV & Sports EPG, VOD with IMDb & Subtitles, and Catchup Archive & DVR Recording.",
+        tab_live: "📺 Live TV & Sports EPG",
+        tab_vod: "🎬 VOD, IMDb & Subtitles",
+        tab_dvr: "↺ Catchup & DVR Recording",
+        mock_live_channels: "Live TV & Sports Channels",
+        mock_ch1_prog: "Champions League: Live Studio",
+        mock_epg_timeline: "Live EPG Timeline",
+        mock_now_airing: "● Now Airing",
+        mock_prog_prev: "Sports News",
+        mock_prog_curr: "Champions League — Live",
+        mock_prog_next: "Evening Highlights",
+        mock_sports_1: "Fast async scan across thousands of channels",
+        mock_epg_map: "Permanent Manual EPG Mapping",
+        mock_epg_map_sub: "Live show verification + minute offset",
+        mock_vod_autocomplete: "Autocomplete · 4 Servers",
+        mock_imdb_plot: "An optimistic American college football coach is hired to manage a British Premier League soccer team despite having zero experience — winning everyone over with heart and humor.",
+        mock_sub_btn: "💬 Subtitles (Hebrew + 50 Languages)",
+        mock_sub_title: "Built-in Subtitles Engine",
+        mock_loaded: "Loaded ✓",
+        mock_dvr_fullscreen: "Full seek bar & controls in fullscreen too",
+        mock_dvr_sched: "EPG-Scheduled DVR Recordings",
+        mock_rec_1: "Champions League Final",
+        mock_rec_active: "Recording · 1.4 GB",
+        mock_rec_2: "Morning Show",
+        mock_rec_queued: "Scheduled",
+        mock_rec_3: "Archive Documentary",
+        mock_rec_done: "Completed ✓",
+        feat_kicker: "EVERYTHING A REAL IPTV PLAYER NEEDS",
+        feat_title: "Crafted for an Effortless Viewing Experience",
+        feat_subtitle: "Speed, stability, and power features you won't find in generic players.",
+        f1_title: "Multi-Protocol Engine",
+        f1_desc: "Connect simultaneously to Stalker / Ministra (full MAG250 profile), Xtream Codes, and M3U URLs or local files.",
+        f2_title: "Global EPG & Live Sports",
+        f2_desc: "Fast automatic matching from thousands of XMLTV sources, manual mapping overrides, and an async Live Sports guide.",
+        f3_title: "Catchup & Precision Seeking",
+        f3_desc: "Watch past broadcasts with an active seek bar, hover time preview, and smooth seeking in both windowed and fullscreen modes.",
+        f4_title: "Live & Scheduled DVR",
+        f4_desc: "One-click live recording or automatic EPG-scheduled recordings (with pre/post padding) and instant playback inside the app.",
+        f5_title: "VOD & Series with IMDb",
+        f5_desc: "Automatic high-res posters, IMDb ratings, synopses, genres, and cast — completely built-in with zero API key required.",
+        f6_title: "Smart Cross-Server Search",
+        f6_desc: "Instant autocomplete as you type and parallel search across all connected servers to find any movie or series immediately.",
+        f7_title: "Multi-Language Subtitles",
+        f7_desc: "Search and load from Wizdom, OpenSubtitles, YIFY & Telegram (@ktuvitrss, @SubsZoneRss) with auto UTF-8 Hebrew fix & live sync.",
+        f8_title: "Zero Telemetry & Portable",
+        f8_desc: "No tracking, local DPAPI encrypted credentials, 64-bit VLC bundled, and instant Hebrew/English UI switching.",
+        demo_kicker: "SEE IT IN ACTION",
+        demo_title: "Quick Demo Video",
+        demo_desc: "A 90-second tour of the EPG, Catchup archive, IMDb cards, and built-in subtitles engine.",
+        demo_card_title: "Chosen Player v5.1 — Quick Tour",
+        demo_card_note: "To embed your YouTube demo here, paste your video ID into SITE_CONFIG.youtubeVideoId at the top of this file.",
+        qs_kicker: "NO INSTALLER · NO POWERSHELL",
+        qs_title: "Start Watching in 3 Simple Steps",
+        qs1_title: "Download & Extract ZIP",
+        qs1_desc: "Download ChosenPlayer-Portable-v5.1.zip and extract the entire folder to your PC (e.g. Desktop). Do not run from inside the ZIP preview.",
+        qs2_title: "Double-Click ChosenPlayer.exe",
+        qs2_desc: "Launches immediately with VLC bundled. On first run in Windows SmartScreen, click More info → Run anyway. Optionally run Create-Desktop-Shortcut.vbs.",
+        qs3_title: "Add Your Own Servers",
+        qs3_desc: "Click + Add Server and enter your Stalker, Xtream Codes, or M3U credentials. All settings stay private and local on your PC.",
+        sup_title: "Love Chosen Player?",
+        sup_desc: "Chosen Player is completely free, ad-free, and built with passion. If it upgrades your viewing experience, consider supporting ongoing development with a coffee.",
+        sup_btn: "Buy Me a Coffee / Support",
+        faq_kicker: "QUICK ANSWERS",
+        faq_title: "Frequently Asked Questions",
+        faq1_q: "Why does Windows SmartScreen appear on first launch?",
+        faq1_a: "Because Chosen Player is a free indie app without a paid commercial code-signing certificate, Windows shows a standard first-run notice. Click \"More info\" and then \"Run anyway\" — Windows will remember your choice.",
+        faq2_q: "Does Chosen Player come with channels, movies, or playlists?",
+        faq2_a: "No. Chosen Player is strictly a media player software and ships completely empty. You must add your own IPTV servers or M3U playlists.",
+        faq3_q: "Do I need to install VLC or .NET separately?",
+        faq3_a: "No! The Portable package includes the required 64-bit VLC libraries, and .NET Framework 4.8 is already built into Windows 10 and Windows 11.",
+        faq4_q: "Where are my servers, passwords, and favorites saved?",
+        faq4_a: "Everything is stored strictly locally on your PC inside your private Windows user data folder, with local DPAPI encryption for credentials. Nothing is ever sent to external servers.",
+        legal_title: "Legal Disclaimer:",
+        legal_body: "Chosen Player is strictly a media player software. This website and application do not provide, host, distribute, or sell any TV channels, movies, series, playlists, or copyrighted media. Users are solely responsible for the sources and content they load into the player.",
+        vlc_credit: "Powered by VideoLAN LibVLC libraries under the LGPL v2.1 license.",
+        modal_title: "Download Chosen Player v5.1",
+        modal_file_lbl: "Filename:",
+        modal_sys_lbl: "Platform:",
+        modal_inc_lbl: "Included:",
+        modal_inc_val: "ChosenPlayer.exe + 64-bit VLC",
+        modal_tip_title: "First-Run Tip (SmartScreen):",
+        modal_tip_body: "Extract the full folder from the ZIP and run ChosenPlayer.exe. If Windows SmartScreen appears, click \"More info\" → \"Run anyway\".",
+        modal_dl_btn: "Start Direct Download",
+        modal_close: "Close",
+        dl_not_configured: "Download URL is not configured yet. Paste your direct ZIP link (GitHub Releases / Google Drive) into SITE_CONFIG.downloadUrl in index.html.",
+        dl_started: "Download started! Check your Downloads folder.",
+        sup_not_configured: "To enable this button, paste your Buy Me a Coffee / PayPal link into SITE_CONFIG.supportUrl."
+      }
+    };
+
+    let currentLang = "he";
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      const isHe = lang === "he";
+      document.documentElement.lang = isHe ? "he" : "en";
+      document.documentElement.dir = isHe ? "rtl" : "ltr";
+
+      // Update active language button label (shows CURRENT active language)
+      document.getElementById("langBtnLabel").textContent = isHe ? "🌐 עברית ▾" : "🌐 English ▾";
+      document.querySelector(".lang-check-he").classList.toggle("hidden", !isHe);
+      document.querySelector(".lang-check-en").classList.toggle("hidden", isHe);
+
+      // Translate all data-i18n nodes
+      const dict = TRANSLATIONS[lang];
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      document.title = isHe
+        ? "Chosen Player — The Coronation | נגן IPTV, EPG, VOD וסדרות ל-Windows"
+        : "Chosen Player — The Coronation | Windows IPTV, EPG, VOD & Series Player";
+    }
+
+    // Language Dropdown Toggle
+    const langBtn = document.getElementById("langBtn");
+    const langMenu = document.getElementById("langMenu");
+    langBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const open = langMenu.classList.toggle("hidden");
+      langBtn.setAttribute("aria-expanded", String(!open));
+    });
+    document.querySelectorAll("[data-set-lang]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        applyLanguage(btn.getAttribute("data-set-lang"));
+        langMenu.classList.add("hidden");
+      });
+    });
+    document.addEventListener("click", () => langMenu.classList.add("hidden"));
+
+    // Mobile Menu
+    const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    mobileMenuBtn.addEventListener("click", () => mobileMenu.classList.toggle("hidden"));
+    function closeMobileMenu() { mobileMenu.classList.add("hidden"); }
+
+    // Interactive App Showcase Tabs
+    function switchShowcaseTab(tabId) {
+      ["live", "vod", "dvr"].forEach((id) => {
+        const panel = document.getElementById("tab-panel-" + id);
+        const btn = document.getElementById("tab-btn-" + id);
+        const active = id === tabId;
+        panel.classList.toggle("hidden", !active);
+        if (active) {
+          btn.className = "showcase-tab px-5 py-2.5 rounded-xl text-sm font-bold transition border cursor-pointer bg-gold-400 text-navy-900 border-gold-400";
+        } else {
+          btn.className = "showcase-tab px-5 py-2.5 rounded-xl text-sm font-bold transition border cursor-pointer bg-navy-800 text-slate-300 border-navy-600 hover:border-gold-400/50";
+        }
+      });
+    }
+
+    // Demo Video Embed / Placeholder
+    function playDemoVideo() {
+      const container = document.getElementById("videoContainer");
+      const id = (SITE_CONFIG.youtubeVideoId || "").trim();
+      if (id) {
+        container.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="Chosen Player Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+      } else {
+        const note = document.getElementById("demoPlaceholderNote");
+        note.classList.add("text-gold-300", "font-semibold");
+      }
+    }
+
+    // FAQ Accordion
+    function toggleFaq(index) {
+      const items = document.querySelectorAll("#faqList > div");
+      items.forEach((item, i) => {
+        const body = item.querySelector(".faq-body");
+        const icon = item.querySelector(".faq-icon");
+        if (i === index) {
+          const isHidden = body.classList.toggle("hidden");
+          icon.textContent = isHidden ? "+" : "−";
+        } else {
+          body.classList.add("hidden");
+          icon.textContent = "+";
+        }
+      });
+    }
+
+    // Download Modal
+    const downloadModal = document.getElementById("downloadModal");
+    function openDownloadModal() {
+      document.getElementById("modalFileName").textContent = SITE_CONFIG.fileName;
+      document.getElementById("downloadStatusMsg").classList.add("hidden");
+      downloadModal.classList.remove("hidden");
+    }
+    function closeDownloadModal() {
+      downloadModal.classList.add("hidden");
+    }
+    downloadModal.addEventListener("click", (e) => {
+      if (e.target === downloadModal) closeDownloadModal();
+    });
+
+    function triggerActualDownload() {
+      const msg = document.getElementById("downloadStatusMsg");
+      const url = (SITE_CONFIG.downloadUrl || "").trim();
+      msg.classList.remove("hidden");
+      if (!url) {
+        msg.textContent = TRANSLATIONS[currentLang].dl_not_configured;
+        return;
+      }
+      msg.textContent = TRANSLATIONS[currentLang].dl_started;
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = SITE_CONFIG.fileName;
+      a.rel = "noopener";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    }
+
+    // Support Button
+    function openSupportLink() {
+      const url = (SITE_CONFIG.supportUrl || "").trim();
+      const notice = document.getElementById("supportNotice");
+      if (url) {
+        window.open(url, "_blank", "noopener,noreferrer");
+      } else {
+        notice.textContent = TRANSLATIONS[currentLang].sup_not_configured;
+        notice.classList.remove("hidden");
+      }
+    }
+
+    // Initialize default Hebrew RTL
+    applyLanguage("he");
+  </script>
+</body>
+</html>
