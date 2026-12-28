@@ -113,6 +113,10 @@ There are two versions: an Android TV app built for the remote, and a Windows pr
 
 Needs Android 7.0 or later.
 
+**The easy way, with Downloader:** install the Downloader app on the TV from the app store, enter the code `6109216` in it and allow the installation. The code always leads to the latest version.
+
+**Or with the file:**
+
 1. Open the **[TV download page](https://github.com/therealpuglatz/chosen-player-android-new/releases/latest)** and download the file that ends in `.apk`.
 2. Open the file on the device. If Android asks, allow installing from the app you opened it with.
 3. Install later versions from inside the app: **Settings → Updates & Help**.
