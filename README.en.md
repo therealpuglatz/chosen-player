@@ -9,7 +9,7 @@
 [![Android TV](https://img.shields.io/github/v/release/therealpuglatz/chosen-player-android-new?label=Android%20TV&logo=androidtv&logoColor=white&color=e54d62)](https://github.com/therealpuglatz/chosen-player-android-new/releases/latest)
 [![Windows](https://img.shields.io/github/v/release/therealpuglatz/chosen-player?label=Windows&color=a8761a)](https://github.com/therealpuglatz/chosen-player/releases/latest)
 
-**[⬇ Download for Android TV](https://github.com/therealpuglatz/chosen-player-android-new/releases/latest)** &nbsp;·&nbsp; **[⬇ Download for Windows](https://github.com/therealpuglatz/chosen-player/releases/latest)** &nbsp;·&nbsp; [עברית](README.md)
+**[⬇ Download for Android TV](https://github.com/therealpuglatz/chosen-player-android-new/releases/latest)** &nbsp;·&nbsp; **[⬇ Download for Windows](https://github.com/therealpuglatz/chosen-player/releases/latest)** &nbsp;·&nbsp; [Telegram channel](https://t.me/chosenplayer) &nbsp;·&nbsp; [עברית](README.md)
 
 </div>
 
@@ -158,6 +158,10 @@ The provider limits how many streams can run at once. Stop watching or recording
 <br>
 On the TV, you scan a code with your phone and can then play videos from the channels and groups already in your account. Chosen Player is not an official Telegram app. It uses the Telegram API.
 </details>
+
+## News on Telegram
+
+New versions, guides and tips are posted in the [Chosen Player channel](https://t.me/chosenplayer), in Hebrew.
 
 ## Found a problem?
 

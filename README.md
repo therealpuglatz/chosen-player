@@ -9,7 +9,7 @@
 [![Android TV](https://img.shields.io/github/v/release/therealpuglatz/chosen-player-android-new?label=Android%20TV&logo=androidtv&logoColor=white&color=e54d62)](https://github.com/therealpuglatz/chosen-player-android-new/releases/latest)
 [![Windows](https://img.shields.io/github/v/release/therealpuglatz/chosen-player?label=Windows&color=a8761a)](https://github.com/therealpuglatz/chosen-player/releases/latest)
 
-**[⬇ הורדה לטלוויזיה](https://github.com/therealpuglatz/chosen-player-android-new/releases/latest)** &nbsp;·&nbsp; **[⬇ הורדה למחשב](https://github.com/therealpuglatz/chosen-player/releases/latest)** &nbsp;·&nbsp; [English](README.en.md)
+**[⬇ הורדה לטלוויזיה](https://github.com/therealpuglatz/chosen-player-android-new/releases/latest)** &nbsp;·&nbsp; **[⬇ הורדה למחשב](https://github.com/therealpuglatz/chosen-player/releases/latest)** &nbsp;·&nbsp; [ערוץ העדכונים בטלגרם](https://t.me/chosenplayer) &nbsp;·&nbsp; [English](README.en.md)
 
 </div>
 
@@ -159,6 +159,10 @@
 <br>
 בטלוויזיה סורקים קוד עם הטלפון, ואז אפשר לנגן סרטונים מהערוצים ומהקבוצות שכבר יש בחשבון שלך. Chosen Player אינה אפליקציה רשמית של טלגרם. היא משתמשת ב-Telegram API.
 </details>
+
+## עדכונים בטלגרם
+
+גרסאות חדשות, הסברים וטיפים מתפרסמים ב[ערוץ של Chosen Player](https://t.me/chosenplayer).
 
 ## מצאת תקלה?
 
