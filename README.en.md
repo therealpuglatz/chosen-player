@@ -65,7 +65,7 @@ There are two versions: an Android TV app built for the remote, and a Windows pr
 **Movies and series**
 - Posters, summaries, IMDb ratings, continue watching and a watchlist.
 - Search across all connected servers.
-- Find subtitles inside the player, including Hebrew from Wizdom, and fix subtitles that run early or late.
+- Find subtitles inside the player, including Hebrew from Wizdom and Ktuvit, and fix subtitles that run early or late.
 
 **Recordings**
 - Record with one click, or from the program guide.
@@ -102,9 +102,10 @@ There are two versions: an Android TV app built for the remote, and a Windows pr
 - Fix subtitles that come too early or too late, and match the TV's refresh rate to the movie.
 - Play videos from your own Telegram, and search for subtitles on more sites.
 
-**Windows 6.21**
-- The version number is shown under the program's name and in the Tools menu.
-- Posters no longer disappear in large categories.
+**Windows 6.22**
+- Subtitles also from Ktuvit, and from a search over SubDL, OpenSubtitles, Addic7ed and other sites.
+- Results appear as the sites answer, and a site that does not answer no longer stops the search.
+- Machine translations are marked, and listed after human ones.
 - Reconnects by itself when the stream drops, a parental code, and a backup you can restore on another PC.
 
 ## Download and install
