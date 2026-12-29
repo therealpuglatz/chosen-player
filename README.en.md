@@ -97,7 +97,9 @@ There are two versions: an Android TV app built for the remote, and a Windows pr
 
 ## What's new
 
-**Android TV 2.28**
+**Android TV 2.31**
+- Fixed live channels that kept loading and never opened, although they worked in other players.
+- A fault report: if a channel does not work, scan a code with your phone to get a file you can send. Your subscription details are hidden in it.
 - An archive program that was stopped in the middle goes on from the same place, also on slow servers.
 - Fix subtitles that come too early or too late, and match the TV's refresh rate to the movie.
 - Play videos from your own Telegram, and search for subtitles on more sites.
@@ -170,7 +172,11 @@ New versions, guides and tips are posted in the [Chosen Player channel](https://
 
 ## Found a problem?
 
-[Open an issue](https://github.com/therealpuglatz/chosen-player/issues). Say which version you have, on which device, and what you did before it happened. **Do not post a server address, username, password or MAC address.**
+[Open an issue](https://github.com/therealpuglatz/chosen-player/issues). Say which version you have, on which device, and what you did before it happened.
+
+On the TV, please add a report too: open the channel that does not work again, wait for the message, and go to **Settings → Updates & Help → Send Report**. Your user name, password and server address are hidden in the report. Channel names are included.
+
+**Do not post a server address, username, password or MAC address.**
 
 ## Disclaimer
 
