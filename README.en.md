@@ -82,12 +82,13 @@ There are two versions: an Android TV app built for the remote, and a Windows pr
 |---|:---:|:---:|
 | Xtream Codes, Stalker / Ministra, M3U | ✓ | ✓ |
 | Program guide and sports screen | ✓ | ✓ |
-| Catch-up | Xtream, Stalker | Xtream, Stalker, M3U |
+| Catch-up | Xtream, Stalker, M3U | Xtream, Stalker, M3U |
 | Movies, series and subtitle search | ✓ | ✓ |
 | Recording and scheduling | One channel at a time | Several channels at once |
 | Parental PIN, backup, sleep timer | ✓ | ✓ |
 | Watching in a small window | ✓ | ✓ |
 | Add a server by scanning a code with your phone | ✓ | |
+| Programming the buttons of the remote | ✓ | |
 | Videos from your own Telegram | ✓ | |
 | Matching the TV's refresh rate | ✓ | |
 | Opening when the device turns on | ✓ | |
@@ -97,12 +98,12 @@ There are two versions: an Android TV app built for the remote, and a Windows pr
 
 ## What's new
 
-**Android TV 2.31**
-- Fixed live channels that kept loading and never opened, although they worked in other players.
-- A fault report: if a channel does not work, scan a code with your phone to get a file you can send. Your subscription details are hidden in it.
-- An archive program that was stopped in the middle goes on from the same place, also on slow servers.
-- Fix subtitles that come too early or too late, and match the TV's refresh rate to the movie.
-- Play videos from your own Telegram, and search for subtitles on more sites.
+**Android TV 2.35**
+- A lighter and faster app, and fewer small jumps in some live channels.
+- Program your remote: choose what each button does, including the color buttons and the digits.
+- Catch-up also for M3U lists, if your provider keeps an archive.
+- Favorites are a category next to the channels, and in search the keyboard opens only when you press OK.
+- A fault report: if something does not work, scan a code with your phone to get a file you can send. Your subscription details are hidden in it.
 
 **Windows 6.22**
 - Subtitles also from Ktuvit, and from a search over SubDL, OpenSubtitles, Addic7ed and other sites.
