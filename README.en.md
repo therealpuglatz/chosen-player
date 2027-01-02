@@ -98,7 +98,9 @@ There are two versions: an Android TV app built for the remote, and a Windows pr
 
 ## What's new
 
-**Android TV 2.35**
+**Android TV 2.37**
+- Continuous catch-up: when a program ends, the next one on the same channel starts by itself.
+- Fixed: the app could freeze and close after connecting to a Stalker server with thousands of channels.
 - A lighter and faster app, and fewer small jumps in some live channels.
 - Program your remote: choose what each button does, including the color buttons and the digits.
 - Catch-up also for M3U lists, if your provider keeps an archive.
